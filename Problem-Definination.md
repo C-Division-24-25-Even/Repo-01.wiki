@@ -22,4 +22,19 @@
 |20|How will visually impaired users interact with the machine effectively?|Tactile buttons,vibration feedbackand voice assistance will help visually impaired users navigate easily|YES|-|-|
 
 
+# BASIC SURVEY REQUIREMENTS
+|Sl.No|Observation from survey|Requirements|
+|-----|-----------------------|------------|
+|1|Weight of machine|It should be easy to carry and portable|
+|2|Interface|The interface must be user friendly since it is for visually impaired people|
+|3|Cost|Machine should be built with minimum budget|
+|4|No. of letters to be taught|The machine must teach all the alphabets|
+|5|Materials to be used|Materials to be used must be light weight and non toxic|
 
+# Identifying Clients Objective
+|Sl.No.|Objectives|
+|------|----------|
+|1|Machine should be automatic|
+|2|Machine should be portable|
+|3|Machine should be user friendly|
+|4|Machine must have a vertical movement efficiently|
