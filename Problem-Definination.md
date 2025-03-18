@@ -22,3 +22,4 @@
 |20|How will visually impaired users interact with the machine effectively?|Tactile buttons,vibration feedbackand voice assistance will help visually impaired users navigate easily|YES|-|-|
 
 
+
