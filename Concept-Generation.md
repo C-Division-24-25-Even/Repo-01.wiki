@@ -21,3 +21,7 @@
 |5.|Speed of Operation|Moderate speed|Fast, Instant feedback|Slow, but accurate|Fast, medium feedback delay|
 |6.|Input/Interaction Method|USB input (pre-programmed text)|Mobile app via Bluetooth  |Physical Braille keypad|Voice command input or sensors|
 |7.|System Feedback Mechanism|None (no feedback for tactile dots)|Pressure-sensitive feedback|Visual/graphical feedback|Audio feedback or tactile vibration|
+
+***
+![Function Tree](https://1drv.ms/i/c/ae8b18c95de00a91/EWOKn_oBWKdDgSYnPgS-GucByNeECvgW_MbNLJ2ijJ6r5g?e=RNto9g)
+https://1drv.ms/i/c/ae8b18c95de00a91/EWOKn_oBWKdDgSYnPgS-GucByNeECvgW_MbNLJ2ijJ6r5g?e=RNto9g
