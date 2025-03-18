@@ -38,3 +38,28 @@
 |2|Machine should be portable|
 |3|Machine should be user friendly|
 |4|Machine must have a vertical movement efficiently|
+
+## Problem Statement 1.1
+Design an automatic Braille display machine for visually impaired individuals involves creating a system that translates text into refreshable Braille dots. The Braille system consists of raised dots arranged in a 3x2 matrix, with each character or symbol represented by a combination of six dots. The system must have real time voice assistance which will the help the people in learning the language efficiently.
+
+# Identify Constraint
+|Sl.No|Constraint|
+|-----|----------|
+|1|Machine should be of Max RS. 2000|
+|2|Machine should be of 10 cubic cm|
+|3|Machine must have durability of 2 years|
+|4|Mechanism must return to its original position within 2 minutes|
+
+## ## Problem Statement 1.2
+Design an automatic Braille display machine for visually impaired individuals involves creating a system that translates text into refreshable Braille dots. The machine must have certain constraints like a maximum price of Rs 2000, compact dimensions not exceeding 10 cubic cm, durablitity for a minimum of 2 years and a mechanism through which the sticks return back to their original position within 2 minutes. The system must have a real time voice assistance which will the help the people in learning the language efficiently.  
+
+# Establish Functions
+|Sl.No|Functions|
+|-----|----------|
+|1|Detect the letter user wants to be displayed|
+|2|vertical movement of the sticks|    
+|3|Teach letters from A-Z|  
+|4|Detect if the finger has been put on the particular dot|    
+|5|vibrate once the process gets completed|
+
+## Problem Statement 1.3
