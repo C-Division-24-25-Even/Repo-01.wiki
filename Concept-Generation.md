@@ -12,6 +12,7 @@
 |9.||Dimensions of the machine should be 10 by 10 cm.|
 |10.||Machine should be durable for minimum 2 years|
 ***
+# Morphological Chart
 |Sl.No|SubFunctions|Means 1|Means 2 |Means 3|Means 4|
 |-----|------------|-------|--------|-------|-------|
 |1.|Control Mechanism |ESP-32|Raspberry pie|Aurdino|Programmable Logic Controller|
@@ -23,6 +24,6 @@
 |7.|System Feedback Mechanism|None (no feedback for tactile dots)|Pressure-sensitive feedback|Visual/graphical feedback|Audio feedback or tactile vibration|
 
 ***
-![Function Tree](https://1drv.ms/i/c/ae8b18c95de00a91/EWOKn_oBWKdDgSYnPgS-GucByNeECvgW_MbNLJ2ijJ6r5g?e=RNto9g)
-https://1drv.ms/i/c/ae8b18c95de00a91/EWOKn_oBWKdDgSYnPgS-GucByNeECvgW_MbNLJ2ijJ6r5g?e=RNto9g
-![Function Tree](https://onedrive.live.com/?cid=AE8B18C95DE00A91&id=AE8B18C95DE00A91%21sfa9f8a63580143a78126273e04be1ae7&parId=AE8B18C95DE00A91%21105&o=OneUp)
+# Function Tree
+![{DC91F86D-9B59-41BC-BE44-EC383623DBE0}](https://github.com/user-attachments/assets/29b83766-4b3b-49f6-9169-cd1985637e9b)
+
