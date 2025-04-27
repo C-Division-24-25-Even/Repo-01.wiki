@@ -38,8 +38,7 @@
 |4|Machine must have a vertical movement efficiently|
 
 ## Problem Statement 1.1
-Design an automatic Braille display machine for visually impaired individuals involves creating a system that translates text into refreshable Braille dots. The Braille system consists of raised dots arranged in a 3x2 matrix, with each character or symbol represented by a combination of six dots. The system must have real time voice assistance which will the help the people in learning the language efficiently.
-
+Design an automatic Braille display machine for visually impaired individuals involves creating a system that translates text into refreshable Braille dots. The Braille system consists of raised sticks on the dots, with each character or symbol represented by a combination of dots. The machine must be of light weight The system must have a real time voice assistance which will the help the people in learning the language efficiently.The machine musthave a user friendly interface 
 # Identify Constraint
 |Sl.No|Constraint|
 |-----|----------|
@@ -49,7 +48,7 @@ Design an automatic Braille display machine for visually impaired individuals in
 |4|Mechanism must return to its original position within 2 minutes|
 
 ## ## Problem Statement 1.2
-Design an automatic Braille display machine for visually impaired individuals involves creating a system that translates text into refreshable Braille dots. The machine must have certain constraints like a maximum price of Rs 2000, compact dimensions not exceeding 10 cubic cm, durablitity for a minimum of 2 years and a mechanism through which the sticks return back to their original position within 2 minutes. The system must have a real time voice assistance which will the help the people in learning the language efficiently.  
+Design an automatic Braille display machine for visually impaired individuals involves creating a system that translates text into refreshable Braille dots.The machine must be portable and have a user friendly interface to teach the language efficiently. The machine must have certain contraints like a maximum price of Rs 2000, compact dimensions not exceeding 10 cubic cm, durablitity for a minimum of 2 years and a mechanism through which the sticks return back to their original position within 1 minute. The system must have a real time voice assistance which will the help the people in learning the language efficiently. 
 
 # Establish Functions
 |Sl.No|Functions|
@@ -61,4 +60,4 @@ Design an automatic Braille display machine for visually impaired individuals in
 |5|vibrate once the process gets completed|
 
 ## Problem Statement 1.3
-The design and development of an automatic Braille display machine for visually impaired individuals.The system must be affordable, with a maximum price constraint of Rs. 2000, dimensions 10 cubic cm, Durability of minimum of 2 years Furthermore, the system should include a reset mechanism that allows the Braille dots to return to their original position within 2 minutes.Function of the Braille display machine is the ability to detect the letter a user wants to display and to translate it into Braille characters, mechanism for the vertical movement of sticks,teach letters from A-Z.The machine must also detect if the finger has been put on the correct dot for the letter being displayed and should have a voice assistance for the so as to indicate which letter has been embossed so as to help the people to learn.
+development of an automatic Braille display machine for visually impaired individuals.The machine must be of light weight ,and have a user friendly inteface for seemless interactions with the users.The system must be affordable, with a maximum price constraint of Rs. 2000, dimensions 10 cubic cm, Durability of minimum of 2 years Furthermore, the system should include a reset mechanism that allows the Braille dots to return to their original position within 1 minute.Function of the Braille display machine is the ability to detect the letter a user wants to display,retrieve the letter pattern, and to translate it into Braille characters, activate mechanism for the vertical movement of sticks,teach letters from A-Z.The machine must also detect if the finger has been put on the correct dot for the letter being displayed and should have a voice assistance for the so as to indicate which letter has been embossed so as to help the people to learn.The machine must have a reliable reset mechanism and an indication for the completion of the process.The machine should be able to provide a hassle-free experience to its users.
