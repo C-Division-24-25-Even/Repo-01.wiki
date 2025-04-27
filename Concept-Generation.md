@@ -1,16 +1,15 @@
 # 4. Concept Generation 
 |Sl.No|Functions from user perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
-|1.|The blind people should be able to learn the braille launguage efficiently|.The box should be transparent so that the mechanism is visible.|
-|2..|They should be able to sence the dots properly|It should have a 2 cross 3 grid system so as to teach the alaphabets from A-Z|
-|3.|Machine should be durable for minimum 2 years|It should have voice assistance to help them learning|
-|4.|Cost of the machine should be 2k.|The bot must be portable|
-|5.||It must run on direct power supply as well as back up battery device.|
-|6.||It must have a reset button.|
-|7.||It must have a start and stop button.|
-|8.||It should be user friendly|
-|9.||Dimensions of the machine should be 10 by 10 cm.|
-|10.||Machine should be durable for minimum 2 years|
+|1.|The blind people should be able to learn the braille launguage efficiently|Bot should be able to take accurate user inputs|
+|2..|They should be able to sence the dots properly|The bot should retrieve letter patterns.|
+|3.|Machine should be durable for sufficient amount of time|The bot should activate mechanism for vertical movement.|
+|4.|Cost of the machine should be affordable.|The sticks should have a vertical movement.|
+|5.||The bot must be able to sense the fingers of the users and give outputs accordingly.|
+|6.||The bot should have feedback learning system. (Ex:Voice assistance,buzzer/beep,etc.)|
+|7.||The bot must have a reset mechanism.|
+|8.||The bot should have an indication after the completion of the process.
+|9.||The bot would have a connectivity to other devices.|
 ***
 # Morphological Chart
 |Sl.No|SubFunctions|Means 1|Means 2 |Means 3|Means 4|
