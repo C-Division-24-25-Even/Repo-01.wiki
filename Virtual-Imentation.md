@@ -21,4 +21,14 @@
 ![image](https://github.com/user-attachments/assets/184dc737-70ce-4bac-b4c6-c572b52dd5d7)
 ## Top Part (Back View)
 ![image](https://github.com/user-attachments/assets/eecdcf9d-d9f9-4b4c-9ff8-3053a9cc0e69)
+## Linkage
+![WhatsApp Image 2025-05-04 at 17 26 06_af49b801](https://github.com/user-attachments/assets/9392113a-d228-4dcc-afcb-b68298af8f3d)
+## Dots (Sticks)
+![image](https://github.com/user-attachments/assets/b4be9b32-3aca-45cb-b1e8-3ccbbbdfb25f)
+![image](https://github.com/user-attachments/assets/ae256d43-97cc-414e-8f0b-0ffd11ef2bc7)
+![image](https://github.com/user-attachments/assets/c45ce56c-98fa-43e4-a926-f27e2e22d20c)
+
+## Flowchart
+![WhatsApp Image 2025-05-04 at 22 45 02_5b3bffb5](https://github.com/user-attachments/assets/169b00cd-758d-4dc0-81f3-ab831b7eab5d)
+
 
