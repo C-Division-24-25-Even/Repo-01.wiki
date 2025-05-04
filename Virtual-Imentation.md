@@ -9,4 +9,16 @@
 ![{0BF21ED1-147D-45C8-A431-6B1EFBC9505E}](https://github.com/user-attachments/assets/82bcf010-fe3c-48ec-88e4-deef371d680c)
  ## Mechanism
 ![{A0DE7BA6-60AD-4DFF-A27A-52CC87B1F013}](https://github.com/user-attachments/assets/a9ffa400-3f39-4e27-9678-de5faa42a4c1)
+## Top Part (Front view)
+![{BFCB0D46-49D7-4FCB-A09E-2843DAD94739}](https://github.com/user-attachments/assets/be60285c-9f22-4fe1-bc39-debe879d48fc)
+## Top Part (Top view)
+![{844FF313-C000-47E7-A362-16FC26A06C7F}](https://github.com/user-attachments/assets/1e89b365-0e7c-4f72-aae5-05f9ed29677b)
+## Top Part (Bottom view)
+![{98E1EDBC-48A8-4C8A-8AEB-5731D7602BEF}](https://github.com/user-attachments/assets/67d2da63-0bd7-4d71-ab56-0e5f7a966244)
+## Top Part (Right View)
+![image](https://github.com/user-attachments/assets/1591e590-e37b-4f41-baeb-a776447b090d)
+## Top Part (left view)
+![image](https://github.com/user-attachments/assets/184dc737-70ce-4bac-b4c6-c572b52dd5d7)
+## Top Part (Back View)
+![image](https://github.com/user-attachments/assets/eecdcf9d-d9f9-4b4c-9ff8-3053a9cc0e69)
 
