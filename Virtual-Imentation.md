@@ -30,5 +30,14 @@
 
 ## Flowchart
 ![WhatsApp Image 2025-05-04 at 22 45 02_5b3bffb5](https://github.com/user-attachments/assets/169b00cd-758d-4dc0-81f3-ab831b7eab5d)
+## Arduino Code
+![{8E225109-8A1D-4297-9995-37387BC7B4E1}](https://github.com/user-attachments/assets/90b95038-86cc-4818-bc9d-8600444d35b5)
+![{78BC922C-44A5-4D15-A193-37D0123D0D1F}](https://github.com/user-attachments/assets/8ea4ddf5-cb09-4fab-b8cc-21a1c67d390f)
+![{147C53C7-3D1F-49A0-B366-0E8EE3D8222F}](https://github.com/user-attachments/assets/338c4e68-233f-42bf-8977-7369e45fd28a)
+![{14436A09-E33F-4278-92F2-23AA2AEB4EE3}](https://github.com/user-attachments/assets/da8952c0-d5a3-4bac-a1f5-f0219fa6389e)
+![{042B9F51-A5A9-45EF-8E60-46C64CBB1594}](https://github.com/user-attachments/assets/bd732dba-5abd-4b07-b2a6-b4572eceabac)
+![{A0817DCD-60C1-466A-A8DF-C2C3519DEFF8}](https://github.com/user-attachments/assets/98b2e193-229c-4054-93c2-d2d99ab73859)
+
+
 
 
