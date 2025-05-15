@@ -1,4 +1,4 @@
-# 2-Dimension Diagrams
+## # 2-Dimension Diagrams
 ## Braille Bot
 ![{FE371397-8057-4EC5-8D6B-94B9374C999E}](https://github.com/user-attachments/assets/b76149ee-2235-4127-863d-f839fb017116)
 ## Stick And Linkages
@@ -38,6 +38,9 @@
 ![{A0817DCD-60C1-466A-A8DF-C2C3519DEFF8}](https://github.com/user-attachments/assets/98b2e193-229c-4054-93c2-d2d99ab73859)
 ## Flowchart
 ![WhatsApp Image 2025-05-04 at 22 45 02_5b3bffb5](https://github.com/user-attachments/assets/169b00cd-758d-4dc0-81f3-ab831b7eab5d)
+## Bill of Materials
+![WhatsApp Image 2025-05-14 at 21 11 54_1a58b5b3](https://github.com/user-attachments/assets/0b09d792-1dbf-46ae-98bc-01e83ff8f2b4)
+
 
 
 
