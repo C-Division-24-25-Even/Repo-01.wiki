@@ -12,6 +12,8 @@
 |9.||The bot would have a connectivity to other devices.|
 ***
 # Morphological Chart
+![{32BDF25F-2C1F-42F0-A6B2-D0FDF33A7D91}](https://github.com/user-attachments/assets/c8c93bce-1e9d-44f6-afe9-66fff1f96be6)
+
 
 
 ***
