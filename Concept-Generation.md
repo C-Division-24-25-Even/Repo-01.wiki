@@ -14,22 +14,17 @@
 # Morphological Chart
 ![{32BDF25F-2C1F-42F0-A6B2-D0FDF33A7D91}](https://github.com/user-attachments/assets/c8c93bce-1e9d-44f6-afe9-66fff1f96be6)
 # Concept Design
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  |   | CONCEPT DESIGN
--- | -- | --
-Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
-1 | Stick movement mechanism | Cam and Follower | Oscilllating push mechanism | Stepper motor and threaded rods | Mechanical lever system
-2 | Concept learning | Letters | Numbers | Words | Public place Navigation
-3 | Reset Mechanism | Auto reset detection | Mechanical reeset(button) | Voice commands | Software command
-4 | Sensing of fingers | Capacitive touchscreens | Infrared Grids | Specialized Sensors | Tactile Sensing
-5 | Connectivity to other devices | USB | Bluetooth | Wifi | Cellular Networks
-6 | System Feedback Mechanism | Buzzer/Beep | Pressure-sensitive feedback | Visual/graphical feedback | Audio feedback
+|Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|-----------|--------------|-----------|-----------|-----------|-----------|
+|1 | Stick movement mechanism | Cam and Follower | Oscilllating push mechanism | Stepper motor and threaded rods | Mechanical lever system|
+|2 | Concept learning | Letters | Numbers | Words | Public place Navigation|
+|3 | Reset Mechanism | Auto reset detection | Mechanical reeset(button) | Voice commands | Software command |
+|4 | Sensing of fingers | Capacitive touchscreens | Infrared Grids | Specialized Sensors | Tactile Sensing |
+|5 | Connectivity to other devices | USB | Bluetooth | Wifi | Cellular Networks |
+|6 | System Feedback Mechanism | Buzzer/Beep | Pressure-sensitive feedback | Visual/graphical feedback | Audio feedback |
 
-<!--EndFragment-->
-</body>
-</html>
+
+
 
 
 
